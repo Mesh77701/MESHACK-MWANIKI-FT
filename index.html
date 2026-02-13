@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meshack Mwaniki Ngumbau | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* General Styles */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Roboto',sans-serif; background:linear-gradient(135deg,#f5f7fa,#dbe4f7); color:#333; line-height:1.6;}
+a {text-decoration:none; color:inherit;}
+h1,h2,h3 {font-family:'Montserrat',sans-serif;}
+
+/* Header */
+header {background:linear-gradient(135deg,#1f1c2c,#2a2a72); color:#fff; padding:50px 20px; text-align:center; border-bottom-left-radius:20px; border-bottom-right-radius:20px;}
+header h1 {font-size:3rem; margin-bottom:10px;}
+header p {font-size:1.2rem; color:#e0e0ff;}
+
+/* About Section */
+section {padding:60px 20px; max-width:1200px; margin:auto;}
+.about {display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:center;}
+.about-text {flex:1; min-width:300px;}
+.about-text h2 {font-size:2rem; margin-bottom:20px; color:#1f1c2c;}
+.about-text p {font-size:1.1rem; margin-bottom:15px;}
+.about-text ul {list-style:none; padding-left:0;}
+.about-text ul li {background:linear-gradient(135deg,#c3d9ff,#f0f7ff); margin-bottom:10px; padding:12px 15px; border-radius:10px; font-weight:500; transition: transform 0.3s ease, background 0.3s ease;}
+.about-text ul li:hover {transform:scale(1.05); background:linear-gradient(135deg,#a0c4ff,#d0e5ff);}
+
+/* Skills Section */
+.skills {text-align:center;}
+.skills h2 {font-size:2rem; margin-bottom:40px; color:#1f1c2c;}
+.skills-grid {display:flex; flex-wrap:wrap; justify-content:center; gap:20px;}
+.skill-card {background:linear-gradient(135deg,#fff,#e6f0ff); padding:22px; border-radius:14px; box-shadow:0 8px 20px rgba(0,0,0,0.1); width:180px; transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease; text-align:center; font-weight:600;}
+.skill-card:hover {transform:translateY(-10px); box-shadow:0 12px 25px rgba(0,0,0,0.2); background:linear-gradient(135deg,#c3d9ff,#a0c4ff);}
+.skill-card h3 {margin-bottom:5px; color:#1f1c2c;}
+
+/* Projects Section */
+.projects, .certificates {text-align:center; margin-top:60px;}
+.projects h2, .certificates h2 {font-size:2rem; margin-bottom:40px; color:#1f1c2c;}
+.project-grid, .cert-grid {display:flex; flex-wrap:wrap; justify-content:center; gap:20px;}
+.project-card, .cert-card {background:linear-gradient(135deg,#fff,#e6f0ff); border-radius:14px; box-shadow:0 8px 20px rgba(0,0,0,0.1); padding:25px; width:280px; position:relative; transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;}
+.project-card:hover, .cert-card:hover {transform:translateY(-10px); box-shadow:0 12px 25px rgba(0,0,0,0.2); background:linear-gradient(135deg,#c3d9ff,#a0c4ff);}
+.project-card h3, .cert-card h3 {margin-bottom:15px; color:#1f1c2c;}
+.project-card a, .cert-card a {display:inline-block; margin-top:10px; padding:10px 15px; background:#1f1c2c; color:#fff; border-radius:8px; transition:background 0.3s ease;}
+.project-card a:hover, .cert-card a:hover {background:#4b4a67;}
+.delete-btn {position:absolute; top:10px; right:10px; background:#ff4d4d; color:#fff; border:none; border-radius:6px; padding:5px 8px; cursor:pointer; font-size:0.9rem; transition:background 0.3s;}
+.delete-btn:hover {background:#cc0000;}
+
+/* Add Project / Certificate Card */
+.add-card {display:flex; flex-direction:column; align-items:center; justify-content:center; height:150px; font-size:1.2rem; font-weight:600; cursor:pointer; border:2px dashed #1f1c2c; border-radius:14px; color:#1f1c2c; transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease; padding:10px;}
+.add-card:hover {transform:scale(1.05); background:#c3d9ff; color:#0a0a0a;}
+
+/* Contact Section */
+.contact {text-align:center; background:linear-gradient(135deg,#1f1c2c,#2a2a72); color:#fff; padding:60px 20px; border-radius:20px;}
+.contact h2 {font-size:2rem; margin-bottom:40px;}
+.contact p, .contact a {font-size:1.1rem; margin-bottom:10px; display:block; color:#fff;}
+.contact a:hover {color:#c3d9ff;}
+
+/* Footer */
+footer {text-align:center; padding:20px; background:#111; color:#ccc; margin-top:20px; border-top-left-radius:20px; border-top-right-radius:20px;}
+
+@media(max-width:768px){.about{flex-direction:column;} .skill-card, .project-card, .cert-card{width:90%;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Meshack Mwaniki Ngumbau</h1>
+<p>Professional Educator | Statistician | Data Scientist | Data Engineer</p>
+</header>
+
+<section class="about">
+<div class="about-text">
+<h2>About Me</h2>
+<p>Hello! I am Meshack Mwaniki Ngumbau, a multi-disciplinary professional with expertise in education, statistics, and data sciences. I thrive on innovation, problem-solving, and challenging existing philosophies to create impactful solutions.</p>
+<h3>Hobbies & Interests:</h3>
+<ul>
+<li>Coding & Building Projects</li>
+<li>Innovating New Ideas</li>
+<li>Problem Solving & Critical Thinking</li>
+<li>Challenging Self & Philosophies</li>
+<li>Adventure & Exploration</li>
+<li>Striving for Excellence</li>
+</ul>
+</div>
+</section>
+
+<section class="skills">
+<h2>Skills & Expertise</h2>
+<div class="skills-grid">
+<div class="skill-card"><h3>Data Science</h3></div>
+<div class="skill-card"><h3>Data Engineering</h3></div>
+<div class="skill-card"><h3>Statistics</h3></div>
+<div class="skill-card"><h3>Python & R</h3></div>
+<div class="skill-card"><h3>SQL</h3></div>
+<div class="skill-card"><h3>Machine Learning</h3></div>
+<div class="skill-card"><h3>Problem Solving</h3></div>
+</div>
+</section>
+
+<section class="projects">
+<h2>My Projects</h2>
+<div class="project-grid" id="projectGrid">
+<div class="project-card">
+<h3>Study Habits Project</h3>
+<a href="https://mesh77701.github.io/STUDY-HABITS-PROJECT-final-review./" target="_blank">View Project</a>
+<button class="delete-btn" onclick="deleteCard(this)">Delete</button>
+</div>
+<div class="project-card">
+<h3>Movie Ratings Project</h3>
+<a href="https://mesh77701.github.io/MOVIE-RATINGS-PROJECT./" target="_blank">View Project</a>
+<button class="delete-btn" onclick="deleteCard(this)">Delete</button>
+</div>
+<div class="project-card add-card" onclick="addProject()">
+<span>+ Add / Upload New Project</span>
+</div>
+</div>
+</section>
+
+<section class="certificates">
+<h2>My Certifications</h2>
+<div class="cert-grid" id="certGrid">
+<div class="cert-card add-card" onclick="addCertificate()">
+<span>+ Add / Upload New Certificate</span>
+</div>
+</div>
+</section>
+
+<section class="contact">
+<h2>Contact Me</h2>
+<p>Phone: <a href="tel:+254740367627">0740367627</a></p>
+<p>Email: <a href="mailto:mwanikingumbau@gmail.com">mwanikingumbau@gmail.com</a></p>
+<p>WhatsApp: <a href="https://wa.me/254740367627" target="_blank">0740367627</a></p>
+</section>
+
+<footer>
+<p>&copy; 2026 Meshack Mwaniki Ngumbau. All rights reserved.</p>
+</footer>
+
+<script>
+function addProject(){
+    let projectName = prompt("Enter Project Name:");
+    if(!projectName) return;
+    let projectLink = prompt("Enter Project URL:");
+    if(!projectLink) return;
+
+    const projectGrid = document.getElementById("projectGrid");
+    const addCard = document.querySelector(".projects .add-card");
+
+    const newCard = document.createElement("div");
+    newCard.className = "project-card";
+    newCard.innerHTML = `<h3>${projectName}</h3>
+    <a href="${projectLink}" target="_blank">View Project</a>
+    <button class="delete-btn" onclick="deleteCard(this)">Delete</button>`;
+
+    projectGrid.insertBefore(newCard, addCard);
+}
+
+function addCertificate(){
+    let certName = prompt("Enter Certificate Name:");
+    if(!certName) return;
+    let certLink = prompt("Enter Certificate URL (PDF or webpage):");
+    if(!certLink) return;
+
+    const certGrid = document.getElementById("certGrid");
+    const addCard = document.querySelector(".certificates .add-card");
+
+    const newCard = document.createElement("div");
+    newCard.className = "cert-card";
+    newCard.innerHTML = `<h3>${certName}</h3>
+    <a href="${certLink}" target="_blank">View Certificate</a>
+    <button class="delete-btn" onclick="deleteCard(this)">Delete</button>`;
+
+    certGrid.insertBefore(newCard, addCard);
+}
+
+function deleteCard(button){
+    if(confirm("Are you sure you want to delete this item?")){
+        button.parentElement.remove();
+    }
+}
+</script>
+</body>
+</html>
